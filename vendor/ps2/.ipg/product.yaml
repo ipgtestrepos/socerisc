@@ -1,0 +1,17 @@
+version: 1.4.11
+root_dir: /home/dan/go/src/ip/ipgrid-test/socerisc/vendor/ps2
+manifest:
+    product_id: 50480d25-fb3f-45cc-bb73-a43dfd2a1f0a
+    release_id: 663f9281-ce51-4c78-89e1-bebc4bdae7c3
+    company: ipgrid
+    name: ps2
+    release: 2-0-0
+    uri: ipgrid/ps2/2-0-0
+    product_type: hard_ip
+    product_category: ""
+    use_semver: true
+    package_sources: true
+    fp_extensions: .v
+    product_index: ipindex
+    last_update: 2025-12-05T13:49:34.611079-05:00
+    description: ""
